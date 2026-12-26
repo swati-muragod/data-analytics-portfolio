@@ -23,3 +23,7 @@ Analyzed Adventure Works sales data to understand business performance and gener
 - Power BI Dashboard
 - Tableau Dashboard
 - Project Presentation
+
+### Power BI Dashboard Preview
+
+![Adventure Works Power BI Dashboard](PowerBI_Dashboard.png)
