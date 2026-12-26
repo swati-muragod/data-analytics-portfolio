@@ -78,3 +78,29 @@ Analyzed Zomato restaurant data to explore restaurant trends, ratings, pricing a
 ![Zomato Tableau Dashboard](Zomato/Zomato_Tableau_Dashboard.png)
 
 **Project Files:** [View Zomato Project](Zomato/)
+
+---
+
+## 🧱 Featured Project: Bricks Management System
+
+### Project Overview
+
+Developed a Bricks Management System to manage stock, customer orders, and business operations.
+
+### Technologies Used
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+
+### Key Features
+- User login and authentication.
+- Forgot password and email reset.
+- Stock management.
+- Order tracking.
+- Admin panel.
+
+### Project Files
+
+[View Bricks Management System Project](BricksManagement/)
