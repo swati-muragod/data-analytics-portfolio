@@ -57,6 +57,24 @@ Analyzed Adventure Works sales data to understand business performance and gener
 
 ![Adventure Works Power BI Dashboard](PowerBI_Dashboard.png)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ---
 
 ## 🍽️ Featured Project: Zomato Data Analysis
