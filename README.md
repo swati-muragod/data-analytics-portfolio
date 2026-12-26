@@ -55,25 +55,7 @@ Analyzed Adventure Works sales data to understand business performance and gener
 
 ### Power BI Dashboard Preview
 
-![Adventure Works Power BI Dashboard](PowerBI_Dashboard.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![Adventure Works Power BI Dashboard](AdventureWorks/PowerBI_Dashboard.png)
 
 ---
 
