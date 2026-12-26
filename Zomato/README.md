@@ -16,6 +16,6 @@ Analyzed Zomato restaurant data to understand restaurant trends, ratings, pricin
 - Compared restaurant pricing.
 - Created data visualizations.
 
-##Tableau Dashboard Preview
-![Zomato Tableau Dashboard]
-(Zomato_Tableau_Dashboard.png)
+## Tableau Dashboard Preview
+
+![Zomato Tableau Dashboard](Zomato_Tableau_Dashboard.png)
