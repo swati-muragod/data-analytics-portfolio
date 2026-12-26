@@ -56,3 +56,23 @@ Analyzed Adventure Works sales data to understand business performance and gener
 ### Power BI Dashboard Preview
 
 ![Adventure Works Power BI Dashboard](PowerBI_Dashboard.png)
+
+---
+
+## 🍽️ Featured Project: Zomato Data Analysis
+
+**Project Overview:**
+
+Analyzed Zomato restaurant data to explore restaurant trends, ratings, pricing and customer preferences.
+
+**Tools Used:**
+- Excel
+- SQL
+- Power BI
+- Tableau
+
+**Tableau Dashboard Preview:**
+
+![Zomato Tableau Dashboard](Zomato/Zomato_Tableau_Dashboard.png)
+
+**Project Files:** [View Zomato Project](Zomato/)
